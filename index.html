@@ -1,0 +1,73 @@
+<!-- procedure without framework
+ 1. coding html with divs by watching desktop version
+ 2. doing the logic part
+ 2.1 solving the mathematical problem
+ 2.2 implement the mathematical problem in js code and html (using data-js and other selectors)
+ 3. Making font-size, padding,margin,width, and height responsive
+3.1 determine padding and margin in desktop view and then use padding/margin:min(px,vw)
+3.2 determine font size in mobile and desktop view and then use using clamp()
+ 4. implementing css in mobile view design 
+ 5. implementing hover states using css(single hover) and js (hover and also including other states by using adding or removing classes in js)
+ 6. implementing active and other states in js using css classes by adding or removing classes
+ 7. implementing the desktop view.
+ 8. accessibility using alt, aria, role etc..
+-->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Social links profile</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      .attribution {
+        font-size: 11px;
+        text-align: center;
+      }
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+      }
+    </style>
+    <link rel="stylesheet" href="styles/index.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header-container"></div>
+    </header>
+    <main>
+      <section id="profile">
+        <img src="assets/images/avatar-jessica.jpeg" alt="" />
+        <h1>Jessica Randall</h1>
+        <h2>London, United Kingdom</h2>
+        <p>"Front-end developer and avid reader."</p>
+        <button>GitHub</button>
+        <button>Frontend Mentor</button>
+        <button>LinkedIn</button>
+        <button>Twitter</button>
+        <button>Instagram</button>
+      </section>
+    </main>
+    <footer>
+      <div class="footer-container">
+        <div class="attribution">
+          Challenge by
+          <a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
+            >Frontend Mentor</a
+          >. Coded by <a href="https://www.frontendmentor.io/profile/frontendsultan">Talha Rehman</a>.
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/index.js"></script>
+  </body>
+</html>
